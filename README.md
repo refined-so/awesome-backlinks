@@ -63,6 +63,7 @@ If you want to sort the list by pricing and DA, check out the list on our [websi
 - [producthunt.com](https://producthunt.com/)
 - [reddit.com](https://reddit.com/)
 - [uneed.best](https://uneed.best/)
+- [rankinpublic.xyz](https://rankinpublic.xyz/agents)
 - [payonceapps.com](https://payonceapps.com/)
 - [buymeacoffee.com](https://buymeacoffee.com/)
 - [zplatform.ai](https://zplatform.ai/)
