@@ -22,6 +22,7 @@ If you want to sort the list by pricing and DA, check out the list on our [websi
 - [launchingnext.com](https://launchingnext.com/)
 - [10words.io](https://10words.io/)
 - [saashub.com](https://saashub.com/)
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [crozdesk.com](https://crozdesk.com/)
 - [webdesign-inspiration.com](https://webdesign-inspiration.com/)
 - [feedmystartup.com](https://feedmystartup.com/)
