@@ -66,6 +66,7 @@ If you want to sort the list by pricing and DA, check out the list on our [websi
 - [payonceapps.com](https://payonceapps.com/)
 - [buymeacoffee.com](https://buymeacoffee.com/)
 - [zplatform.ai](https://zplatform.ai/)
+- [SponsorRadar](https://www.sponsorradar.io) - Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking
 
 ## Paid submission websites
 
